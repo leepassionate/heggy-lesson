@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HEGGY — 1:1 작곡·보컬 레슨</title>
+<meta name="description" content="MISAMO·ITZY·(여자)아이들의 곡을 만든 현역 작곡가 혜기(Heggy)의 1:1 작곡·보컬 레슨">
+<meta property="og:title" content="HEGGY — 1:1 작곡·보컬 레슨">
+<meta property="og:description" content="MISAMO·ITZY·(여자)아이들의 곡을 만든 현역 작곡가에게 1:1로 배우세요. 신규 레슨생 모집 중.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💿</text></svg>">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --haze:#EDEAF4;
+  --haze-deep:#E2DDEF;
+  --ink:#0F0E13;
+  --ink-soft:#4A4657;
+  --violet:#6C55E0;
+  --violet-deep:#2E2470;
+  --pink:#FF4FA0;
+  --line:rgba(15,14,19,.14);
+  --line-inv:rgba(255,255,255,.14);
+  --disp:"Syne",sans-serif;
+  --body:"Pretendard Variable",Pretendard,-apple-system,sans-serif;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,monospace;
+  --irid:linear-gradient(104deg,#2E2470 0%,#6C55E0 32%,#B44FD8 54%,#FF4FA0 72%,#6C55E0 100%);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+/* film grain — AI-clean한 그라디언트에 질감 부여 */
+body::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:2000;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--body);
+  background:var(--haze);
+  color:var(--ink);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+  word-break:keep-all;
+}
+::selection{background:var(--pink);color:#fff}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* ---------- header ---------- */
+.top{
+  position:absolute;top:0;left:0;right:0;z-index:10;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:22px 28px;
+}
+.top .logo{font-family:var(--disp);font-weight:800;font-size:18px;letter-spacing:.06em}
+.top .logo span{color:var(--pink)}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  font-weight:700;font-size:15px;letter-spacing:-.01em;
+  padding:13px 24px;border-radius:999px;
+  background:var(--ink);color:#fff;
+  transition:background .25s,transform .25s,box-shadow .25s;
+}
+.btn:hover{background:var(--violet);transform:translateY(-2px);box-shadow:0 10px 24px rgba(108,85,224,.35)}
+.btn.small{padding:9px 18px;font-size:13.5px}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.pink{background:var(--pink)}
+.btn.pink:hover{background:#fff;color:var(--ink)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:6px}
+
+/* ---------- hero ---------- */
+.hero{
+  min-height:100svh;
+  display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:24px;
+  max-width:1180px;margin:0 auto;padding:120px 28px 60px;
+  position:relative;
+}
+.eyebrow{
+  font-family:var(--mono);font-size:12.5px;letter-spacing:.22em;
+  color:var(--ink-soft);text-transform:uppercase;
+  display:flex;align-items:center;gap:12px;
+}
+.eyebrow::before{content:"";width:34px;height:1.5px;background:var(--pink)}
+.hero h1{
+  font-family:var(--disp);font-weight:800;
+  font-size:clamp(40px,12.5vw,164px);
+  line-height:.94;letter-spacing:-.015em;
+  margin:18px 0 8px;
+  background:var(--irid);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+  padding-right:.08em;
+}
+.hero .sub{
+  font-size:clamp(19px,2.4vw,25px);font-weight:800;letter-spacing:-.03em;
+  line-height:1.45;max-width:21em;
+}
+.hero .desc{
+  margin-top:14px;color:var(--ink-soft);font-size:16.5px;max-width:34em;
+}
+.badges{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:9px 16px;border-radius:999px;
+  background:#fff;border:1px solid var(--line);
+  font-family:var(--mono);font-size:12.5px;letter-spacing:.02em;font-weight:600;
+  box-shadow:0 4px 14px rgba(46,36,112,.08);
+}
+.badge b{color:var(--pink);font-weight:800}
+.badge .dot{
+  width:8px;height:8px;border-radius:50%;background:var(--pink);flex-shrink:0;
+  animation:pulse 1.6s ease-in-out infinite;
+}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,79,160,.5)}50%{box-shadow:0 0 0 6px rgba(255,79,160,0)}}
+.hero .cta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+
+/* CD */
+.cd-zone{display:flex;justify-content:center;align-items:center}
+.cd{
+  display:block;width:clamp(280px,32vw,430px);aspect-ratio:1;border-radius:50%;
+  position:relative;flex-shrink:0;cursor:pointer;
+  background:
+    radial-gradient(circle at 32% 28%,rgba(255,255,255,.95),rgba(255,255,255,0) 42%),
+    conic-gradient(from 210deg,
+      #fdfdff,#ffd9ec 11%,#d9c8ff 24%,#c5ecff 37%,#fff2cf 50%,
+      #ffd0e8 61%,#cfd8ff 74%,#dcfff0 87%,#fdfdff);
+  box-shadow:0 30px 70px rgba(46,36,112,.28),inset 0 0 0 1px rgba(255,255,255,.7);
+  animation:spin 40s linear infinite;
+}
+.cd::before{
+  content:"";position:absolute;inset:30%;border-radius:50%;
+  background:rgba(255,255,255,.62);
+  box-shadow:inset 0 0 0 1px rgba(15,14,19,.07);
+}
+.cd::after{
+  content:"";position:absolute;inset:44.5%;border-radius:50%;
+  background:var(--haze);
+  box-shadow:inset 0 2px 6px rgba(15,14,19,.22),0 0 0 1px rgba(15,14,19,.06);
+}
+.cd .label{
+  position:absolute;inset:0;display:grid;place-items:center;
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.28em;
+  color:rgba(15,14,19,.55);text-transform:uppercase;
+}
+.cd .label i{font-style:normal;transform:translateY(-330%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---------- marquee ---------- */
+.marquee{
+  background:var(--ink);color:#fff;overflow:hidden;
+  padding:16px 0;border-top:1px solid var(--ink);
+}
+.marquee .track{
+  display:flex;gap:0;width:max-content;
+  animation:slide 26s linear infinite;
+}
+.marquee span{
+  font-family:var(--disp);font-weight:700;font-size:16px;letter-spacing:.14em;
+  white-space:nowrap;padding:0 26px;text-transform:uppercase;
+  display:flex;align-items:center;gap:52px;
+}
+.marquee i{font-style:normal;color:var(--pink);font-size:13px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- sections common ---------- */
+section{padding:104px 0}
+.sec-head{margin-bottom:52px}
+.sec-head .eyebrow{margin-bottom:14px}
+.sec-head h2{
+  font-size:clamp(30px,4.4vw,46px);font-weight:800;letter-spacing:-.04em;line-height:1.2;
+}
+.dark{background:var(--ink);color:#fff}
+.dark .eyebrow{color:rgba(255,255,255,.55)}
+.dark .eyebrow::before{background:var(--pink)}
+
+/* ---------- credits / tracklist ---------- */
+.credits .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.credits .note{font-family:var(--mono);font-size:12.5px;color:rgba(255,255,255,.45);letter-spacing:.06em}
+.tracklist{list-style:none;border-top:1px solid var(--line-inv)}
+.track-row{
+  display:grid;grid-template-columns:64px 1fr auto;
+  gap:20px;align-items:center;
+  padding:22px 10px;border-bottom:1px solid var(--line-inv);
+  transition:background .2s;
+}
+.track-row:hover{background:rgba(255,255,255,.045)}
+.tno{font-family:var(--mono);font-size:14px;color:rgba(255,255,255,.4)}
+.ttitle{
+  font-family:var(--disp);font-weight:700;font-size:clamp(18px,2.4vw,24px);
+  letter-spacing:-.01em;line-height:1.25;display:block;
+}
+.track-row:hover .ttitle{color:var(--pink)}
+.ttitle .tag{
+  font-family:var(--mono);font-weight:600;font-size:10.5px;letter-spacing:.14em;
+  vertical-align:middle;margin-left:10px;padding:3px 9px;border-radius:999px;
+  background:var(--pink);color:#fff;text-transform:uppercase;
+}
+.tmeta{display:block;margin-top:5px;font-size:14.5px;color:rgba(255,255,255,.55)}
+.tbadge{
+  display:inline-flex;align-items:center;gap:6px;margin-top:9px;
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;
+  color:#0F0E13;background:linear-gradient(100deg,#EDE9FF,#FFD9EC);
+  padding:5px 12px;border-radius:999px;font-weight:700;
+}
+.tside{text-align:right}
+.trole{display:block;font-size:13.5px;color:rgba(255,255,255,.75);font-weight:600}
+.tyear{display:block;margin-top:4px;font-family:var(--mono);font-size:12px;color:rgba(255,255,255,.35)}
+.listen{
+  display:inline-flex;align-items:center;gap:7px;margin-top:10px;
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;font-weight:600;
+  padding:6px 14px;border-radius:999px;
+  color:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.28);
+  transition:background .2s,border-color .2s,color .2s;
+}
+.listen:hover{background:var(--pink);border-color:var(--pink);color:#fff}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:start}
+.about p{font-size:17.5px;color:var(--ink-soft);max-width:36em}
+.about p + p{margin-top:18px}
+.about p strong{color:var(--ink)}
+.stats{display:grid;gap:0;border-top:1.5px solid var(--ink)}
+.stat{padding:24px 4px;border-bottom:1px solid var(--line)}
+.stat .num{
+  font-family:var(--disp);font-weight:800;font-size:clamp(34px,4.5vw,48px);
+  letter-spacing:-.02em;line-height:1.05;
+  background:var(--irid);-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.stat .cap{margin-top:6px;font-size:14px;color:var(--ink-soft);font-weight:600}
+
+/* ---------- lessons ---------- */
+.lessons{background:var(--haze-deep)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.card{
+  background:#fff;border-radius:24px;padding:40px 36px;
+  border:1px solid var(--line);
+  display:flex;flex-direction:column;gap:0;
+  transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(46,36,112,.14)}
+.card .k{
+  font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--violet);
+  font-weight:700;text-transform:uppercase;
+}
+.card h3{
+  font-size:clamp(24px,3vw,30px);font-weight:800;letter-spacing:-.03em;
+  margin:12px 0 6px;
+}
+.card .for{font-size:14.5px;color:var(--ink-soft);padding-bottom:20px;border-bottom:1px solid var(--line)}
+.card ul{list-style:none;margin-top:20px;display:grid;gap:12px}
+.card li{
+  display:flex;gap:12px;align-items:baseline;font-size:15.5px;font-weight:600;
+}
+.card li::before{content:"✦";color:var(--pink);font-size:12px;flex-shrink:0}
+.card .card-note{
+  margin-top:26px;padding-top:18px;border-top:1px dashed var(--line);
+  font-size:13px;color:var(--ink-soft);
+}
+
+/* ---------- flow ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:28px 24px;position:relative;
+}
+.step .n{
+  font-family:var(--disp);font-weight:800;font-size:15px;
+  color:var(--pink);letter-spacing:.08em;
+}
+.step h4{font-size:18px;font-weight:800;letter-spacing:-.02em;margin:10px 0 6px}
+.step p{font-size:14px;color:var(--ink-soft)}
+
+/* ---------- faq ---------- */
+.faq-list{border-top:1.5px solid var(--ink);max-width:820px}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list summary{
+  cursor:pointer;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:20px;
+  padding:24px 4px;font-size:17.5px;font-weight:700;letter-spacing:-.02em;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{
+  content:"+";font-family:var(--disp);font-weight:700;font-size:22px;
+  color:var(--violet);transition:transform .25s;flex-shrink:0;
+}
+.faq-list details[open] summary::after{transform:rotate(45deg)}
+.faq-list details p{padding:0 4px 24px;color:var(--ink-soft);font-size:15.5px;max-width:40em}
+
+/* ---------- final cta ---------- */
+.final{position:relative;overflow:hidden;text-align:center}
+.final .glow{
+  position:absolute;width:720px;height:720px;border-radius:50%;
+  background:radial-gradient(circle,rgba(108,85,224,.5),rgba(255,79,160,.18) 55%,transparent 70%);
+  left:50%;top:55%;transform:translate(-50%,-50%);pointer-events:none;
+}
+.final h2{
+  font-family:var(--disp);font-weight:800;
+  font-size:clamp(40px,7vw,84px);letter-spacing:-.02em;line-height:1.02;
+  position:relative;
+}
+.final .ko{
+  position:relative;margin:20px auto 0;font-size:clamp(17px,2.2vw,21px);
+  color:rgba(255,255,255,.72);max-width:30em;
+}
+.final .cta{position:relative;margin-top:38px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.final .handle{
+  position:relative;margin-top:26px;font-family:var(--mono);font-size:13px;
+  letter-spacing:.14em;color:rgba(255,255,255,.45);
+}
+
+/* ---------- footer ---------- */
+footer{
+  background:var(--ink);color:rgba(255,255,255,.4);
+  padding:26px 0 40px;border-top:1px solid var(--line-inv);
+  font-family:var(--mono);font-size:12px;letter-spacing:.08em;
+}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a:hover{color:#fff}
+
+/* ---------- reveal (JS 있을 때만 숨김 — no-JS에서도 콘텐츠 항상 보임) ---------- */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;padding-top:104px;text-align:left;gap:48px}
+  .cd-zone{order:-1;margin-top:8px}
+  .cd{width:clamp(200px,52vw,300px)}
+  .hero{min-height:auto;padding-bottom:80px}
+  .about-grid{grid-template-columns:1fr;gap:44px}
+  .cards{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  section{padding:76px 0}
+  .track-row{grid-template-columns:44px 1fr;row-gap:8px}
+  .tside{grid-column:2;text-align:left;display:flex;gap:14px;align-items:baseline}
+  .tside .tyear{margin-top:0}
+}
+@media (max-width:520px){
+  .steps{grid-template-columns:1fr}
+  .top{padding:18px 20px}
+}
+@media (prefers-reduced-motion:reduce){
+  .cd,.marquee .track{animation:none}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="logo">HEGGY<span>.</span></div>
+  <a class="btn small" href="https://ig.me/m/heggyjeans" target="_blank" rel="noopener" aria-label="인스타그램 DM으로 레슨 문의">레슨 문의 ↗</a>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <p class="eyebrow">Topliner · Songwriter · Lyricist</p>
+    <h1>HEGGY</h1>
+    <p class="sub">MISAMO · ITZY · (여자)아이들의 곡을 만든 현역 작곡가에게, 1:1로 배웁니다.</p>
+    <p class="desc">멜로디 한 줄에서 발매까지 — 차트에서 검증된 작업 프로세스를 그대로 알려드리는 작곡·보컬 레슨.</p>
+    <div class="badges">
+      <div class="badge"><span class="dot" aria-hidden="true"></span>신규 레슨생 모집 중</div>
+      <div class="badge">✦ <b>Billboard JAPAN Hot Albums #1</b>&nbsp;앨범 타이틀곡 작곡</div>
+    </div>
+    <div class="cta">
+      <a class="btn" href="https://ig.me/m/heggyjeans" target="_blank" rel="noopener">인스타 DM으로 문의</a>
+      <a class="btn ghost" href="#credits">크레딧 보기 ↓</a>
+    </div>
+  </div>
+  <div class="cd-zone">
+    <a href="#credits" class="cd" aria-label="크레딧 보러 가기">
+      <div class="label"><i>Heggy · 1:1 Lesson</i></div>
+    </a>
+  </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>MISAMO <i>✦</i> ITZY <i>✦</i> (G)I-DLE <i>✦</i> AILEE <i>✦</i> 이영지 <i>✦</i> STAYC <i>✦</i> YERIN <i>✦</i> MW:MEU <i>✦</i></span>
+    <span>MISAMO <i>✦</i> ITZY <i>✦</i> (G)I-DLE <i>✦</i> AILEE <i>✦</i> 이영지 <i>✦</i> STAYC <i>✦</i> YERIN <i>✦</i> MW:MEU <i>✦</i></span>
+  </div>
+</div>
+
+<!-- CREDITS -->
+<section class="dark credits" id="credits">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow">Liner Notes</p>
+        <h2>Selected Credits</h2>
+      </div>
+      <p class="note">RELEASED WORKS — COMPOSED / WRITTEN / DIRECTED BY HEGGY</p>
+    </div>
+    <ul class="tracklist">
+      <li class="track-row reveal">
+        <span class="tno">01</span>
+        <div>
+          <span class="ttitle">Confetti<span class="tag">Title</span></span>
+          <span class="tmeta">MISAMO — JAPAN 1st ALBUM 〈PLAY〉</span>
+          <span class="tbadge">✦ Billboard JAPAN Hot Albums #1</span>
+        
+          <a class="listen" href="https://www.youtube.com/results?search_query=MISAMO+Confetti" target="_blank" rel="noopener" aria-label="Confetti 유튜브에서 듣기">▶ 듣기</a>
+        </div>
+        <div class="tside"><span class="trole">작곡</span><span class="tyear">2026</span></div>
+      </li>
+      <li class="track-row reveal">
+        <span class="tno">02</span>
+        <div>
+          <span class="ttitle">Walk</span>
+          <span class="tmeta">ITZY — The 10th Mini Album 〈Girls Will Be Girls〉</span>
+        
+          <a class="listen" href="https://www.youtube.com/results?search_query=ITZY+Walk" target="_blank" rel="noopener" aria-label="Walk 유튜브에서 듣기">▶ 듣기</a>
+        </div>
+        <div class="tside"><span class="trole">작곡 · 코러스</span><span class="tyear">2025</span></div>
+      </li>
+      <li class="track-row reveal">
+        <span class="tno">03</span>
+        <div>
+          <span class="ttitle">Last Forever</span>
+          <span class="tmeta">(여자)아이들 — 7th Mini Album 〈I SWAY〉</span>
+        
+          <a class="listen" href="https://www.youtube.com/results?search_query=%EC%97%AC%EC%9E%90%EC%95%84%EC%9D%B4%EB%93%A4+Last+Forever" target="_blank" rel="noopener" aria-label="Last Forever 유튜브에서 듣기">▶ 듣기</a>
+        </div>
+        <div class="tside"><span class="trole">작곡 · 작사</span><span class="tyear">2024</span></div>
+      </li>
+      <li class="track-row reveal">
+        <span class="tno">04</span>
+        <div>
+          <span class="ttitle">STRONGER</span>
+          <span class="tmeta">에일리 AILEE</span>
+        
+          <a class="listen" href="https://www.youtube.com/results?search_query=%EC%97%90%EC%9D%BC%EB%A6%AC+STRONGER" target="_blank" rel="noopener" aria-label="STRONGER 유튜브에서 듣기">▶ 듣기</a>
+        </div>
+        <div class="tside"><span class="trole">작곡 · 작사 · 가이드 · 코러스</span><span class="tyear">2024</span></div>
+      </li>
+      <li class="track-row reveal">
+        <span class="tno">05</span>
+        <div>
+          <span class="ttitle">F!RE</span>
+          <span class="tmeta">이영지 (feat. 하모나이즈)</span>
+        
+          <a class="listen" href="https://www.youtube.com/results?search_query=%EC%9D%B4%EC%98%81%EC%A7%80+FIRE" target="_blank" rel="noopener" aria-label="F!RE 유튜브에서 듣기">▶ 듣기</a>
+        </div>
+        <div class="tside"><span class="trole">작곡 · 작사 · 가이드 · 코러스</span><span class="tyear">2023</span></div>
+      </li>
+      <li class="track-row reveal">
+        <span class="tno">06</span>
+        <div>
+          <span class="ttitle">One Thing</span>
+          <span class="tmeta">예린 YERIN — 3rd Mini Album 〈Rewrite〉 (feat. 김다연 of Kep1er)</span>
+        
+          <a class="listen" href="https://www.youtube.com/results?search_query=%EC%98%88%EB%A6%B0+One+Thing" target="_blank" rel="noopener" aria-label="One Thing 유튜브에서 듣기">▶ 듣기</a>
+        </div>
+        <div class="tside"><span class="trole">작곡</span><span class="tyear">2024</span></div>
+      </li>
+      <li class="track-row reveal">
+        <span class="tno">07</span>
+        <div>
+          <span class="ttitle">FIND</span>
+          <span class="tmeta">STAYC — The 1st Album 〈Metamorphic〉</span>
+        
+          <a class="listen" href="https://www.youtube.com/results?search_query=STAYC+FIND" target="_blank" rel="noopener" aria-label="FIND 유튜브에서 듣기">▶ 듣기</a>
+        </div>
+        <div class="tside"><span class="trole">코러스</span><span class="tyear">2024</span></div>
+      </li>
+      <li class="track-row reveal">
+        <span class="tno">08</span>
+        <div>
+          <span class="ttitle">Paper Plane<span class="tag">Title</span> / Gummy Clock</span>
+          <span class="tmeta">MW:MEU 뮤 — The 1st Single Album 〈Paper Plane〉</span>
+        
+          <a class="listen" href="https://www.youtube.com/results?search_query=MW%3AMEU+Paper+Plane" target="_blank" rel="noopener" aria-label="Paper Plane 유튜브에서 듣기">▶ 듣기</a>
+        </div>
+        <div class="tside"><span class="trole">작곡 · 보컬 디렉팅 · 코러스</span><span class="tyear">2026</span></div>
+      </li>
+      <li class="track-row reveal">
+        <span class="tno">09</span>
+        <div>
+          <span class="ttitle">Three Winters Ago</span>
+          <span class="tmeta">Heggy — 1st Single · 아티스트 데뷔</span>
+        
+          <a class="listen" href="https://www.youtube.com/results?search_query=Heggy+Three+Winters+Ago" target="_blank" rel="noopener" aria-label="Three Winters Ago 유튜브에서 듣기">▶ 듣기</a>
+        </div>
+        <div class="tside"><span class="trole">아티스트</span><span class="tyear">2025</span></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">About Heggy</p>
+      <h2>곡을 '가르치는' 사람이 아니라,<br>지금도 '내는' 사람</h2>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p><strong>트와이스 미사모의 일본 1집 타이틀곡</strong>부터 ITZY · (여자)아이들 · 에일리 · 이영지 · STAYC의 수록곡까지. 혜기는 지금 이 순간에도 발매되는 곡을 쓰고 있는 현역 톱라이너입니다.</p>
+        <p>작곡, 작사, 가이드 보컬, 코러스, 신인 아티스트 보컬 디렉팅 — <strong>곡 하나가 세상에 나오기까지의 전 과정</strong>을 직접 해왔기 때문에, 레슨도 이론이 아니라 실제 현장의 방식 그대로 진행됩니다.</p>
+        <p>2025년 겨울에는 본인의 첫 싱글 'Three Winters Ago'를 발표하며 아티스트 활동도 시작했습니다. 만드는 사람의 감각과 부르는 사람의 감각, 둘 다 아는 선생님을 만나기는 쉽지 않습니다.</p>
+      </div>
+      <div class="stats reveal">
+        <div class="stat"><div class="num">#1</div><div class="cap">Billboard JAPAN Hot Albums — 타이틀곡 작곡 앨범</div></div>
+        <div class="stat"><div class="num">10곡</div><div class="cap">발매 크레딧 (작곡·작사·디렉팅)</div></div>
+        <div class="stat"><div class="num">8팀</div><div class="cap">함께 작업한 아티스트</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LESSONS -->
+<section class="lessons">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Programs</p>
+      <h2>무엇을 배우고 싶나요?</h2>
+    </div>
+    <div class="cards">
+      <div class="card reveal">
+        <p class="k">Program 01</p>
+        <h3>작곡 · 톱라인</h3>
+        <p class="for">K-pop 작곡가·톱라이너 지망생 / 내 데모를 완성하고 싶은 분 / 취미로 자작곡을 만들고 싶은 분</p>
+        <ul>
+          <li>멜로디 · 훅 디자인 — 귀에 남는 라인 만들기</li>
+          <li>톱라인 메이킹 실습 — 트랙 위에 멜로디 얹기</li>
+          <li>작사와 운율 설계 — 가사가 붙는 멜로디 쓰기</li>
+          <li>데모 완성과 피칭 — 곡이 팔리는 과정 이해하기</li>
+        </ul>
+        <p class="card-note">레벨 진단 후 1:1 맞춤 커리큘럼 · 입문자 환영</p>
+      </div>
+      <div class="card reveal">
+        <p class="k">Program 02</p>
+        <h3>보컬</h3>
+        <p class="for">보컬리스트 지망 · 오디션 준비생 / 나만의 톤을 찾고 싶은 분 / 노래가 더 좋아지고 싶은 분</p>
+        <ul>
+          <li>발성 · 호흡 기본기 — 흔들리지 않는 소리</li>
+          <li>곡 해석과 스타일링 — 같은 곡도 다르게 들리는 이유</li>
+          <li>가이드 · 코러스 레코딩 실습 — 마이크 앞에서 배우기</li>
+          <li>디렉팅 소화하는 법 — 현장에서 통하는 보컬</li>
+        </ul>
+        <p class="card-note">레벨 진단 후 1:1 맞춤 커리큘럼 · 입문자 환영</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="flow">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">How It Works</p>
+      <h2>시작은 DM 한 통이면 됩니다</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <p class="n">STEP 01</p>
+        <h4>DM 문의</h4>
+        <p>배우고 싶은 분야와 간단한 목표를 보내주세요.</p>
+      </div>
+      <div class="step reveal">
+        <p class="n">STEP 02</p>
+        <h4>상담 · 진단</h4>
+        <p>현재 레벨과 목표를 함께 확인하고 방향을 잡습니다.</p>
+      </div>
+      <div class="step reveal">
+        <p class="n">STEP 03</p>
+        <h4>맞춤 커리큘럼</h4>
+        <p>목표에 맞춰 1:1 커리큘럼을 설계합니다.</p>
+      </div>
+      <div class="step reveal">
+        <p class="n">STEP 04</p>
+        <h4>레슨 시작</h4>
+        <p>실제 작업 방식 그대로, 결과물이 남는 레슨.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2>자주 묻는 질문</h2>
+    </div>
+    <div class="faq-list reveal">
+      <details>
+        <summary>완전 입문자도 배울 수 있나요?</summary>
+        <p>네. 첫 상담에서 레벨을 진단하고 기초부터 커리큘럼을 설계합니다. 경험보다 배우고 싶은 마음이 중요해요.</p>
+      </details>
+      <details>
+        <summary>장비나 프로그램이 없어도 되나요?</summary>
+        <p>시작 단계에서는 필요하지 않습니다. 진도에 따라 필요한 장비와 프로그램은 그때 맞춰 안내해 드려요.</p>
+      </details>
+      <details>
+        <summary>레슨은 어디서, 어떻게 진행되나요?</summary>
+        <p>모든 레슨은 1:1 개인 레슨입니다. 장소·방식·일정 옵션은 첫 상담에서 목표에 맞게 함께 정해요 — DM 주시면 가능한 옵션을 바로 안내해 드립니다.</p>
+      </details>
+      <details>
+        <summary>수강료는 어떻게 되나요?</summary>
+        <p>분야(작곡/보컬)와 횟수 구성에 따라 달라집니다. DM으로 목표를 알려주시면 맞는 구성과 수강료를 함께 안내해 드려요. 상담은 부담 없이 무료입니다.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="dark final">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 class="reveal">YOUR SONG<br>STARTS HERE</h2>
+    <p class="ko reveal">차트 위의 곡을 만든 사람에게 배우는 첫 소절.<br>신규 레슨생 상담 접수 중 — 지금 DM으로 시작하세요.</p>
+    <div class="cta reveal">
+      <a class="btn pink" href="https://ig.me/m/heggyjeans" target="_blank" rel="noopener">@heggyjeans DM 보내기</a>
+    </div>
+    <p class="handle reveal">INSTAGRAM — @HEGGYJEANS</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>HEGGY © 2026 — 1:1 COMPOSITION & VOCAL LESSON</span>
+    <a href="https://www.instagram.com/heggyjeans/" target="_blank" rel="noopener">INSTAGRAM ↗</a>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>{
+  es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{
+  el.style.transitionDelay=(i%4*70)+'ms';
+  io.observe(el);
+});
+</script>
+</body>
+</html>
